@@ -9,7 +9,8 @@ pub fn part_one(input: &str) -> Option<String> {
 }
 
 pub fn part_two(input: &str) -> Option<String> {
-    find_loc(input, "X")
+    //find_loc(input, "X")
+    None
 }
 
 pub fn find_loc(input: &str, target: &str) -> Option<String> {
